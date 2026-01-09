@@ -4,7 +4,7 @@ class Account {
 double balance = 0.0;
 Scanner sc = new Scanner(System.in);
 
-        public double add() {System.out.print("\nIevadiet pievienojamo summu: ");
+        public void add() {System.out.print("\nIevadiet pievienojamo summu: ");
                     double dep = Double.parseDouble(sc.nextLine());
                     if (dep < 0) {
                         System.out.println("\nSummai jābūt pozitīvai");
@@ -13,7 +13,7 @@ Scanner sc = new Scanner(System.in);
                     }
         }
 
-        public double remove()  {       
+        public void remove()  {       
             System.out.print("\nIevadiet izņemto summu: ");
                     double wit = Double.parseDouble(sc.nextLine());
                     if (wit < 0) {
@@ -24,10 +24,9 @@ Scanner sc = new Scanner(System.in);
                         balance -= wit;
                     }
         }
+
+        public void balance() {
+        System.out.println("Konta balanss: " + balance);
+
+    }
 }
-
-        
-        
-
-
-

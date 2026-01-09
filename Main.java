@@ -3,7 +3,7 @@ import java.util.Scanner;
 class Main {
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
-        double balance = 0.0;
+        Account account = new Account();
 
         System.out.println("Internetbanka!");
 
@@ -11,19 +11,15 @@ class Main {
             System.out.print("\nIzvēlies darbību (1 => pievienot, 2 => izņemt, 3 => balanss, 4 => iziet): ");
             String cmd = sc.nextLine();
 
-            if (cmd.equals("4")) {
-                break;
-            }
-
             switch (cmd) {
                 case "1":
-                    Account.add();
+                    account.add(); 
                     break;
                 case "2":
-                    
+                    account.remove();
                     break;
                 case "3":
-                    System.out.print("Konta balanss: " + balance);
+                    account.balance();
                     break;
                 case "4":
                     System.out.print("Visu labu!");
